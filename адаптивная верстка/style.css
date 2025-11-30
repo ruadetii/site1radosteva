@@ -1,0 +1,784 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('fonts/fonts/TenorSans/TenorSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; 
+}
+@font-face {
+    font-family: 'MyFont2';
+    src: url('fonts/fonts/LibreFranklin/LibreFranklin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; 
+}
+@font-face {
+    font-family: 'MyFont3';
+    src:url('fonts/fonts/SourceSerifPro/SourceSerifPro-Light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.pol{
+    background: black;
+    margin-top: 4px;
+}
+body {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+header .NOICELAND {
+    font-weight: bold;
+    font-size: 35px;
+    margin-left: 20px;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    border-bottom: 1px solid rgb(177, 177, 177);
+    width: 100%;
+    padding: 0 20px;
+}
+
+header nav {
+    margin-left: auto;
+    margin-top: 0;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+}
+
+main {
+    margin-top: 60px;
+    padding: 0 20px;
+}
+
+.photo1 {
+    background: url(img/ph1.jpg) center/cover;
+    width: 220%;
+    height: 493px;
+}
+
+.ar1 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.rr {
+    color: gray;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+.s1 {
+    margin-left: 0;
+    margin-top: 20px;
+}
+
+.s1 h2 {
+    font-size: 45px;
+    text-transform: uppercase;
+    margin: 10px 0;
+    font-family: 'MyFont', Arial, sans-serif;
+    font-weight: 100;
+}
+
+.s1 h3 {
+    color: gray;
+    margin-top: 25px;
+    font-family: 'MyFont3', Arial, sans-serif;
+}
+
+.photo2, .photo3, .photo4, .photo5, .photo6, .photo7 {
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+
+.photo2 { background: url(img/ph22.jpg) center/cover; }
+.photo3 { background: url(img/ph3.jpg) center/cover; }
+.photo4 { background: url(img/ph4.jpg) center/cover; }
+.photo5 { background: url(img/ph5.jpg) center/cover; }
+.photo6 { background: url(img/ph6.jpg) center/cover; }
+.photo7 { background: url(img/ph7.jpg) center/cover; }
+
+/* Стили для слайдера */
+.ar21 {
+    position: relative;
+    margin-top: 60px;
+    border-bottom: 1px solid rgb(177, 177, 177);
+    padding-bottom: 90px;
+    overflow: hidden;
+}
+
+.slider-container {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 100%;
+}
+
+.slider-container section {
+    flex: 0 0 100%;
+    padding: 0 15px;
+}
+
+.ar21 h2 {
+    text-transform: uppercase;
+    margin: 10px 0;
+    font-family: 'MyFont', Arial, sans-serif;
+    font-weight: 100;
+}
+
+.ee, .ew, .ot {
+    margin-left: 0;
+}
+
+.name {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 25px;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+/* Навигация слайдера */
+.slider-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.slider-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.slider-dot.active {
+    background-color: #000;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s;
+}
+
+.slider-arrow:hover {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+
+.slider-arrow.prev {
+    left: 10px;
+}
+
+.slider-arrow.next {
+    right: 10px;
+}
+
+.ggg {
+    margin-top: 90px;
+    margin-left: 120px;
+    color: gray;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+.ar3 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.ar3 h2 {
+    text-transform: uppercase;
+    margin: 10px 0;
+    font-family: 'MyFont', Arial, sans-serif;
+    font-weight: 100;
+}
+
+
+.photo8, .photo9, .photo10, .photo11, .photo12, .photo13, .photo14, .photo15 {
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+
+.photo8 { background: url(img/1ph.jpg) center/cover; }
+.photo9 { background: url(img/ph9.jpg) center/cover; }
+.photo10 { background: url(img/ph10.jpg) center/cover; }
+.photo11 { background: url(img/ph11.jpg) center/cover; }
+.photo12 { background: url(img/ph12.jpg) center/cover; }
+.photo13 { background: url(img/ph13.jpg) center/cover; }
+.photo14 { background: url(img/ph14.jpg) center/cover; }
+.photo15 { background: url(img/ph15.jpg) center/cover; }
+
+.bt1 {
+    background: white;
+    color: black;
+    height: 54px;
+    width: 205px;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+.bt1:hover {
+    background: black;
+    color: white;
+}
+
+.bt {
+    text-align: center;
+    margin-top: 83px;
+    border-bottom: 1px solid rgb(177, 177, 177);
+    padding-bottom: 90px;
+    width: 100%;
+    margin-left: 0;
+}
+
+.photo16, .photo17, .photo18, .photo19 {
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 300px;
+}
+
+.photo16 { background: url(img/ph16.jpg) center/cover; }
+.photo17 { background: url(img/ph17.jpg) center/cover; }
+.photo18 { background: url(img/ph18.jpg) center/cover; }
+.photo19 { background: url(img/ph19.jpg) center/cover; }
+
+.ott {
+    margin-left: 0;
+}
+
+footer {
+    background: rgb(22, 22, 22);
+    color: white;
+    margin-top: 90px;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.nach {
+    display: flex;
+    flex-direction: column;
+    padding-top: 93px;
+    border-bottom: 1px solid rgb(177, 177, 177);
+    padding-bottom: 60px;
+}
+
+.nach p {
+    color: gray;
+    text-transform: uppercase;
+    margin-left: 0;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+.cat {
+    margin-left: 0;
+    color: gray;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: white;
+    line-height: 1.8;
+}
+
+.sub {
+    display: flex;
+    margin-top: 15px;
+}
+
+.sub nav {
+    margin-left: 122px;
+    margin-top: 20px;
+    margin-right: -243px;
+    
+}
+
+.sub div {
+    margin-top: 30px;
+}
+
+.sub div p {
+    text-transform: uppercase;
+    color: gray;
+    line-height: 14px;
+    margin-bottom: 10px;
+}
+
+.bt2 {
+    background: black;
+    color: white;
+    border: 1px solid white;
+    height: 55px;
+    width: 79px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.input {
+    height: 48px;
+    max-width: 221px;
+    color: gray;
+    padding: 0 10px;
+}
+
+.catji {
+    display: flex;
+    flex-direction: column;
+}
+
+.cat1, .cat2 {
+    color: gray;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+.fuu {
+    padding-bottom: 90px;
+    font-family: 'MyFont2', Arial, sans-serif;
+}
+
+.sub2 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0;
+    margin-top: 15px;
+}
+
+.sub2 nav {
+    margin-top: 20px;
+    
+}
+
+.navd, .navdd {
+    margin-left: 0;
+}
+.cat{
+    margin-left: 122px;
+}
+.menu{
+    display: none;
+    
+    flex-direction: column;
+}
+.modal{
+    display: none;
+    position: absolute;
+    width: 320px;
+    height: 300px;
+    overflow: auto;
+    background: white;
+    border-radius: 5%;
+    
+    text-align: center;
+    margin-left: 570px;
+    border: 2px solid black;
+}
+.close{
+    height: 30px;
+    width: 60px;
+    margin-top: 20px;
+    margin-right: 10px;
+    background: #FF7400;
+    color: white;
+
+}
+
+
+/* Медиа-запросы для адаптивности */
+@media (min-width: 768px) {
+    header .NOICELAND {
+        margin-left: 40px;
+    }
+    
+    header nav ul li a {
+        margin-right: 30px;
+    }
+    
+    .photo1 {
+        height: 515px;
+    }
+    
+    .ar1 {
+        flex-direction: row;
+        margin-left: 40px;
+    }
+    
+    .s1 {
+        margin-left: 40px;
+    }
+    
+    .ar2 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-left: 40px;
+    }
+    
+    .ar2 section {
+        flex: 0 0 calc(50% - 20px);
+        margin-right: 20px;
+        margin-bottom: 30px;
+    }
+    
+    /* Адаптация слайдера для планшетов */
+    .slider-container section {
+        flex: 0 0 50%;
+    }
+    
+    .ee, .ew {
+        margin-left: 0;
+    }
+    
+    .ar3 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-left: 40px;
+    }
+    
+    .ar3 section {
+        flex: 0 0 calc(50% - 20px);
+        margin-right: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .ot {
+        margin-left: 0;
+    }
+    
+    .photo16, .photo17, .photo18, .photo19 {
+        height: 350px;
+    }
+    
+    .nach {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .nach p {
+        margin-left: 15px;
+    }
+    
+    .sub {
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+    
+    .sub nav {
+        flex: 0 0 25%;
+        margin-left: 10px;
+    }
+    
+    .sub div {
+        flex: 0 0 100%;
+        margin-top: 30px;
+    }
+    
+    .catji {
+        flex-direction: row;
+    }
+    
+    .cat1, .cat2 {
+        margin-left: 40px;
+    }
+    
+    .sub2 {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .sub2 nav {
+        flex: 0 0 33.33%;
+    }
+    .cat{
+        margin-left: 10px;
+    }
+    .nav{
+        margin-left: 10px;
+    }
+    .navd{
+        margin-left: -100px;
+    }
+    .navdd{
+        margin-left: -124px;
+    }
+}
+
+@media (min-width: 1024px) {
+    header .NOICELAND {
+        margin-left: 120px;
+    }
+    
+    header nav ul li a {
+        margin-right: 40px;
+    }
+    
+    main {
+        padding: 0;
+    }
+    
+    .ar1 {
+        margin-left: 120px;
+    }
+    
+    .photo1 {
+        height: 545px;
+        width: 156%;
+    }
+    .ar21{
+        margin-left: 120px;
+    }
+    .ar2 {
+        margin-left: 120px;
+        flex-wrap: nowrap;
+        display: flex;
+    }
+    
+    .ar2 section {
+        flex: 1;
+        margin-right: 0;
+    }
+    
+    /* Адаптация слайдера для десктопов */
+    .slider-container section {
+        flex: 0 0 33.333%;
+    }
+    
+    .ee {
+        margin-left: 80px;
+    }
+    
+    .ew {
+        margin-left: 80px;
+    }
+    
+    .ar3 {
+        margin-left: 120px;
+        flex-wrap: nowrap;
+    }
+    
+    .ar3 section {
+        flex: 1;
+        margin-right: 0;
+    }
+    
+    .ot {
+        margin-left: 60px;
+    }
+    
+    .photo16, .photo17, .photo18, .photo19 {
+        width: 590px;
+        height: 387px;
+    }
+    
+    .ott {
+        margin-left: 138px;
+    }
+    
+    footer {
+        padding: 0;
+    }
+    
+    .nach {
+        margin-left: 120px;
+        margin-right: 120px;
+    }
+    
+    .sub {
+        margin-left: 0;
+        flex-direction: row;
+    }
+    .sub nav{
+        margin-left: 115px;
+    }
+    .sub div {
+        margin-left: 105px;
+        margin-top: -10px;
+        flex: 0 0 auto;
+        .modal{
+            margin-left: -850px;
+        }
+    }
+    
+    .cat1 {
+        margin-left: 147px;
+    }
+    
+    .cat2 {
+        margin-left: 124px;
+    }
+    
+    .sub2 {
+        margin-left: 80px;
+    }
+    
+    .navd {
+        margin-left: -216px;
+    }
+    
+    .navdd {
+        margin-left: -208px;
+    }
+    .nav{
+        margin-left: 42px;
+    }
+    .cat{
+        margin-left: 117px;
+    }
+}
+@media (min-width: 320px) and (max-width: 480px){
+    .sub {
+        flex-direction: column;
+    }
+    .cat{
+        margin-left: 0px;
+    }
+    .sub nav{
+        margin-left: 0px;
+    }
+    header{
+        flex-direction: column;
+    }
+    header nav{
+        margin-left: 40px;
+        display: none;
+    }
+    .tree{
+        display: block;
+        height: 100px;
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        margin-top: 30px;
+    }
+    .tree:hover {
+        transform: scale(1.1);
+    }
+    
+    .pol {
+        
+        height: 6px;
+        width: 40px;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    .pol:nth-child(1) {
+        top: 0;
+    }
+    
+    .pol:nth-child(2) {
+        top: 50%;
+    }
+    
+    .pol:nth-child(3) {
+        bottom: 0;
+    }
+    
+    /* Анимация при активации */
+    .tree.active .pol:nth-child(1) {    
+        top: 50%;
+    }
+    
+    
+    
+    .tree.active .pol:nth-child(3) {
+        
+        bottom: 50%;
+    }
+    
+    .menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+        margin-top: 20px;
+        display: block;
+        
+    }
+    
+    .menu.active {
+        max-height: 300px;
+    }
+    
+    .menu ul {
+        list-style: none;
+        padding: 20px;
+        background-color: black;
+    }
+    
+    .menu li {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        transition: all 0.3s ease;
+    }
+    
+    .menu li:last-child {
+        border-bottom: none;
+    }
+    
+    .menu li:hover {
+        background: rgba(255, 255, 255, 0.1);
+        transform: translateX(10px);
+    }
+    
+    .menu a {
+        color:white;
+        text-decoration: none;
+        font-size: 1.2rem;
+        display: block;
+    }
+}
